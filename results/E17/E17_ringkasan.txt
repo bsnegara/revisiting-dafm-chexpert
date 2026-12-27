@@ -1,0 +1,26 @@
+A1 arah (da_lit): DIDUKUNG | selisih per seed [0.0283, 0.0113, 0.0395], p=0.085
+A1m besar (da_lit): DIDUKUNG | rerata +0.0263 (Ihler +0,021)
+A2 DA perlu (da_lit): TIDAK didukung | fm-da_lit [-0.0154, -0.0035, -0.0289], rho fm 5 temuan 0.303
+A3(i) langka (da_lit): DIDUKUNG | AP langka [0.0021, 0.006, 0.0096]
+A3(ii) akurasi menutupi (da_lit): TIDAK didukung | PL acc 0.740, presisi+ langka 0.089
+A1 arah (da_uni): DIDUKUNG | selisih per seed [0.0185, 0.0158, 0.025], p=0.019
+A1m besar (da_uni): DIDUKUNG | rerata +0.0198 (Ihler +0,021)
+A2 DA perlu (da_uni): TIDAK didukung | fm-da_uni [-0.0056, -0.0081, -0.0144], rho fm 5 temuan 0.303
+A3(i) langka (da_uni): DIDUKUNG | AP langka [0.0062, 0.0113, 0.0156]
+A3(ii) akurasi menutupi (da_uni): TIDAK didukung | PL acc 0.871, presisi+ langka 0.143
+  B1 rare_up: oracle-berlabel AP langka [0.0014, 0.0048, 0.0028], p=0.095
+  B1 rare_down: oracle-berlabel AP langka [-0.0016, 0.0004, -0.0008], p=0.361
+B1 target penting: TIDAK didukung | harus lolos di kedua skenario
+B2 DA-uniform seleksi berlebih: TIDAK didukung | {'noshift': np.float64(0.6), 'rare_up': np.float64(0.36), 'rare_down': np.float64(2.15)}
+B3 rare_up (deskriptif):
+        PL presisi+ langka  PL recall+ langka  rho langka
+metode                                                   
+da_lab               0.308              0.020       0.050
+da_orc               0.289              0.028       0.076
+da_uni               0.235              0.078       0.356
+B3 rare_down (deskriptif):
+        PL presisi+ langka  PL recall+ langka  rho langka
+metode                                                   
+da_lab               0.059              0.022       0.279
+da_orc               0.064              0.012       0.119
+da_uni               0.041              0.078       2.155

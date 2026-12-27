@@ -1,0 +1,61 @@
+{
+ "IMG": 224,
+ "SEED": 42,
+ "TEST_FRAC": 0.1,
+ "N_LAB": 5000,
+ "CLASSES": [
+  "Enlarged Cardiomediastinum",
+  "Cardiomegaly",
+  "Lung Opacity",
+  "Lung Lesion",
+  "Edema",
+  "Consolidation",
+  "Pneumonia",
+  "Atelectasis",
+  "Pneumothorax",
+  "Pleural Effusion",
+  "Pleural Other",
+  "Fracture",
+  "Support Devices"
+ ],
+ "COMPETITION": [
+  "Atelectasis",
+  "Cardiomegaly",
+  "Consolidation",
+  "Edema",
+  "Pleural Effusion"
+ ],
+ "BACKBONE": "resnetv2_50x1_bit.goog_in21k",
+ "B": 32,
+ "M": 64,
+ "LR": 0.003,
+ "MOMENTUM": 0.9,
+ "WD": 0.0,
+ "EMA": 0.999,
+ "ITERS_A": 12000,
+ "ITERS_B": 12000,
+ "WARMUP": 0,
+ "LAMBDA_U": 0.5,
+ "TAU": 0.95,
+ "DA_QUEUE": 256,
+ "CUTOUT": false,
+ "EVAL_EVERY": 1500,
+ "EVAL_SUBSET": 5000,
+ "RARE_THR": 0.1,
+ "SCEN": {
+  "rare_up": [
+   1.0,
+   0.35
+  ],
+  "rare_down": [
+   0.2,
+   1.0
+  ]
+ },
+ "SEEDS": [
+  0,
+  1,
+  2
+ ],
+ "TIME_BUDGET_H": 4.5
+}
