@@ -1,5 +1,7 @@
 # Revisiting distribution-aware multi-label FixMatch on CheXpert
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25677777.svg)](https://doi.org/10.5281/zenodo.25677777)
+
 Code and aggregated results for the paper
 
 > B. S. Negara, *Revisiting Distribution-Aware Multi-Label FixMatch on CheXpert: Reproducibility, Rare Findings, and Prevalence Shift* (under review).
