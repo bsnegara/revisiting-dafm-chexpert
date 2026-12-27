@@ -19,7 +19,7 @@ This is an independent re-implementation of ML-FixMatch with distribution alignm
 
 ## Data
 
-CheXpert-v1.0-small must be obtained from the Stanford AIMI Center under its licence; no images or labels are redistributed here. The notebooks expect the Kaggle copy of CheXpert-v1.0-small and a file `split_and_prior.npz` with patient-level split indices (`idx_lab`, `idx_unl`, `idx_test`) into the frontal training images; the 5,000-image labeled sets are then drawn per seed inside the notebook. The split file will be added to this repository.
+CheXpert-v1.0-small must be obtained from the Stanford AIMI Center under its licence; no images or labels are redistributed here. The notebooks expect the Kaggle copy of CheXpert-v1.0-small and a file `split_and_prior.npz` with patient-level split indices (`idx_lab`, `idx_unl`, `idx_test`) into the frontal training images; the 5,000-image labeled sets are then drawn per seed inside the notebook. The split file is provided in `splits/split_and_prior.npz`; it contains only image indices (`idx_lab` 17,509, `idx_unl` 154,312, `idx_test` 19,206, by patient) into the frontal images of CheXpert-v1.0-small `train.csv` in file order, and the aggregate per-finding prevalence of each part. Upload this folder as a Kaggle dataset and add it as an input.
 
 Label handling: uncertain labels (−1) are masked from the loss and all metrics; blank entries are treated as negative.
 
